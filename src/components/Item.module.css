@@ -1,0 +1,14 @@
+.list-items{
+  background-color: rgb(52, 52, 52);
+  color: rgb(253, 253, 253);
+}
+
+.head{
+  color: rgb(254, 1, 1);
+  text-align: center;
+}
+
+.Button{
+  margin: 10px;
+  float: right;
+}
