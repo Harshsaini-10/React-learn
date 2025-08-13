@@ -11,7 +11,7 @@ let Items = ({ Fooditems }) => {
     <li className={`${styles["list-items"]}  list-group-item`}>
       {Fooditems}
       <button className={`${styles["Button"]} btn btn-warning`}  
-      onClick={(e) => buyButton(e)}>Buy</button>
+      onClick={buyButton}>Buy</button>
     </li>
   );
 };

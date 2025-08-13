@@ -3,6 +3,7 @@ import FoodItems from "./components/FoodItems";
 import Head from "./components/Head";
 import ErrorMess from "./components/ErrorMess";
 import Container from "./components/container";
+import Foodinput from "./components/Foodinput";
 
 function App() {
   // let foodItems = [];
@@ -19,6 +20,8 @@ function App() {
       <Head></Head>
 
       <ErrorMess FoodItems={foodItems}></ErrorMess>
+
+      <Foodinput></Foodinput>
 
       {/* Tarnary opretor */}
       {/* {foodItems.length === 0 ? <h1>I am still hangry</h1> : null} */}
