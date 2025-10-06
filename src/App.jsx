@@ -13,6 +13,10 @@ function App() {
   //   return <h1>I am still hangry</h1>
   // }
 
+  const HendleOnChange = (e) => {
+    console.log(e.target.value)
+  }
+
   return (
     <>
     
@@ -21,7 +25,7 @@ function App() {
 
       <ErrorMess FoodItems={foodItems}></ErrorMess>
 
-      <Foodinput></Foodinput>
+      <Foodinput HendleOnChange = {HendleOnChange}></Foodinput>
 
       {/* Tarnary opretor */}
       {/* {foodItems.length === 0 ? <h1>I am still hangry</h1> : null} */}
